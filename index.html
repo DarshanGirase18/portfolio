@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Darshan Motilal Girase | Creative Developer portfolio featuring AI, web, and IoT projects.">
+  <title>Darshan Girase Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Syne:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cursor-glow"></div>
+  <div class="page-noise"></div>
+  <canvas class="particle-canvas" aria-hidden="true"></canvas>
+
+  <header class="navbar">
+    <a class="brand" href="#home">Darshan Girase</a>
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#home">Home</a>
+      <a href="#education">Education</a>
+      <a href="#projects">Projects</a>
+      <a href="#services">Services</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow reveal">Always dare to think the unthinkable thoughts.</p>
+          <div class="emoji-row reveal" aria-hidden="true">
+            <span class="emoji-chip">&#x1F916;</span>
+            <span class="emoji-chip">&#x1F4BB;</span>
+            <span class="emoji-chip">&#x1F4E1;</span>
+          </div>
+          <h1 class="hero-title">
+            <span class="script reveal">Creative</span>
+            <span class="block reveal">DEVELOPER.</span>
+          </h1>
+          <div class="hero-actions reveal">
+            <a class="button button-primary" href="#projects">Explore Work</a>
+            <a class="button button-secondary" href="assets/Darshan-Girase-Resume.pdf" download>Download Resume</a>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal">
+          <div class="orb-shell">
+            <div id="three-container" aria-label="Interactive 3D sphere"></div>
+            <div class="orb-reflection"></div>
+          </div>
+        </div>
+
+        <aside class="hero-panel reveal">
+          <p class="panel-intro">Hi, I'm Darshan Motilal Girase, a B.Tech student and creative developer.</p>
+          <p class="panel-text">
+            I build intelligent and immersive products across AI, web, and connected devices. Recent work includes
+            an <strong>AI Phishing Detection System</strong> and a <strong>Hand Tracking Project</strong>, shaped by a
+            strong passion for AI + Web + IoT.
+          </p>
+          <div class="focus-list">
+            <span>AI Systems</span>
+            <span>Interactive Web</span>
+            <span>IoT Concepts</span>
+          </div>
+          <div class="social-links">
+            <a href="https://github.com/DarshanGirase18" target="_blank" rel="noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/darshan-girase-32790927b?utm_source=share&amp;utm_campaign=share_via&amp;utm_content=profile&amp;utm_medium=android_app" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/darshan.girase18/" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="skills section" id="services">
+      <div class="section-heading">
+        <p class="eyebrow">Capabilities</p>
+        <div class="heading-icons fade-section" aria-hidden="true">
+          <span class="emoji-chip">&#x1F9E0;</span>
+          <span class="emoji-chip">&#x2699;&#xFE0F;</span>
+          <span class="emoji-chip">&#x1F310;</span>
+        </div>
+        <h2>Building elegant products at the edge of code and intelligence.</h2>
+      </div>
+
+      <div class="skills-grid">
+        <article class="skill-card fade-section" data-badge="&#x1F9E0;">
+          <div class="skill-header">
+            <span>AI/ML</span>
+            <span>91%</span>
+          </div>
+          <div class="skill-bar"><span data-width="91%"></span></div>
+        </article>
+        <article class="skill-card fade-section" data-badge="&#x1F4BB;">
+          <div class="skill-header">
+            <span>Web Development</span>
+            <span>94%</span>
+          </div>
+          <div class="skill-bar"><span data-width="94%"></span></div>
+        </article>
+        <article class="skill-card fade-section" data-badge="&#x1F4E1;">
+          <div class="skill-header">
+            <span>IoT</span>
+            <span>83%</span>
+          </div>
+          <div class="skill-bar"><span data-width="83%"></span></div>
+        </article>
+        <article class="skill-card fade-section" data-badge="&#x26A1;">
+          <div class="skill-header">
+            <span>Java / Python</span>
+            <span>89%</span>
+          </div>
+          <div class="skill-bar"><span data-width="89%"></span></div>
+        </article>
+      </div>
+
+      <div class="tag-row fade-section">
+        <span>Computer Vision</span>
+        <span>Frontend Experiences</span>
+        <span>Automation</span>
+        <span>Sensor-Driven Interfaces</span>
+      </div>
+    </section>
+
+    <section class="education section" id="education">
+      <div class="section-heading">
+        <p class="eyebrow">Education</p>
+        <div class="heading-icons fade-section" aria-hidden="true">
+          <span class="emoji-chip">&#x1F4D8;</span>
+          <span class="emoji-chip">&#x1F3EB;</span>
+          <span class="emoji-chip">&#x1F393;</span>
+        </div>
+        <h2>The academic journey shaping my foundation in technology.</h2>
+      </div>
+
+      <div class="education-grid">
+        <article class="education-card fade-section" data-badge="&#x1F4D8;">
+          <div class="education-meta">
+            <span>2021</span>
+            <span>Schooling</span>
+          </div>
+          <h3>Ahina International School</h3>
+          <p>SSC</p>
+          <strong>76.6 percentile</strong>
+        </article>
+
+        <article class="education-card fade-section" data-badge="&#x1F9E0;">
+          <div class="education-meta">
+            <span>2021 - 2024</span>
+            <span>Diploma</span>
+          </div>
+          <h3>Ahina Institute Of Technology</h3>
+          <p>Diploma in Computer Technology</p>
+          <strong>84.11 percentile</strong>
+        </article>
+
+        <article class="education-card fade-section" data-badge="&#x1F393;">
+          <div class="education-meta">
+            <span>Present</span>
+            <span>Undergraduate</span>
+          </div>
+          <h3>Ahinsa Institute Of Technology</h3>
+          <p>Bachelor Of Technology</p>
+          <strong>Currently pursuing</strong>
+        </article>
+      </div>
+    </section>
+
+    <section class="projects section" id="projects">
+      <div class="section-heading">
+        <p class="eyebrow">Selected Projects</p>
+        <div class="heading-icons fade-section" aria-hidden="true">
+          <span class="emoji-chip">&#x1F6E1;&#xFE0F;</span>
+          <span class="emoji-chip">&#x2728;</span>
+          <span class="emoji-chip">&#x270B;</span>
+        </div>
+        <h2>Two concept-driven builds that reflect my approach to practical innovation.</h2>
+      </div>
+
+      <div class="project-grid">
+        <article class="project-card fade-section" data-badge="&#x1F6E1;&#xFE0F;">
+          <div class="project-meta">
+            <span>01</span>
+            <span>AI + Security</span>
+          </div>
+          <h3>AI Phishing Detection System</h3>
+          <p>
+            A machine-learning focused concept that identifies suspicious patterns in messages and links, aiming to
+            improve trust and real-time threat awareness.
+          </p>
+          <a class="button button-secondary" href="#">View Project</a>
+        </article>
+
+        <article class="project-card fade-section" data-badge="&#x270B;">
+          <div class="project-meta">
+            <span>02</span>
+            <span>Computer Vision</span>
+          </div>
+          <h3>Hand Tracking Project</h3>
+          <p>
+            An interactive vision experiment that translates hand movement into responsive digital controls, exploring
+            natural interfaces and motion-based interactions.
+          </p>
+          <a class="button button-secondary" href="#">View Project</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" id="contact">
+    <div class="footer-inner">
+      <div class="footer-copy">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's connect.</h2>
+        <p class="contact-text">
+          Darshan Motilalsing Girase, 17 Vidya Nagar, Dondaicha, Dhule, Maharashtra
+        </p>
+      </div>
+      <div class="footer-links">
+        <a href="tel:+919325294192">9325294192</a>
+        <a href="mailto:darshangirase1203@gmail.com">darshangirase1203@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r158/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
